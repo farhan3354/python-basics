@@ -1,4 +1,5 @@
 fruits=["Apple","Banana","Cherry","Date"]
+fru=["orange","Blue"]
 print(fruits)
 
 fruits[0]
@@ -33,3 +34,7 @@ fruits=["Apple","Banana","Cherry","Date"]
 for fruit in fruits:
     print(fruit)
 
+
+
+fruits.extend(fru)
+print(fruits)
