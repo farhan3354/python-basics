@@ -38,3 +38,39 @@ for fruit in fruits:
 
 fruits.extend(fru)
 print(fruits)
+
+zipfixed=zip(fruits,fru)
+print(list(zipfixed))
+
+print(dict(zip(fruits,fru)))
+print(fruits.index("Cherry"))
+
+x=fruits.count("Apple")
+print(x)
+
+x=[x for x in fruits if "y" in x]
+print(x)
+
+x=[x for x in fruits if x.startswith("B")]
+print(x)
+
+x=[x for x in fruits if x.endswith("e")]
+print(x)
+
+xjoin=",".join(fruits)
+print(xjoin)
+
+slslipit=xjoin.split(",")
+print(slslipit)
+
+x=[x for x in fruits if len(x)>5]
+print(x)
+
+xs=x[0:2]
+print(xs)
+
+x=x[2:4]
+print(x)
+
+sd=[s for s in fruits if s[-1] == 'e']
+print(sd)
