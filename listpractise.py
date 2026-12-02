@@ -74,3 +74,10 @@ print(x)
 
 sd=[s for s in fruits if s[-1] == 'e']
 print(sd)
+
+list1 = [1, 2, 3,34,23,12,45,56,67,89,45,67,78,90]
+print(list1[2:7:1])
+
+print(list1[::2])
+print(list1[::-1])
+print(list1[::3])

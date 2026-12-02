@@ -62,3 +62,23 @@ print(combined)
 
 con={person["name"]: person["age"] for person in data1 if person["age"] > 30}
 print(con) 
+
+for person in data1:
+    if person["age"] > 30:
+        print(person["name"])
+
+data2 =[
+    {"name": "Alice", "age": 28, "city": "Chicago","status": "active"},
+    {"name": "Bob", "age": 35, "city": "Houston","status": "inactive"},
+    {"name": "Charlie", "age": 40, "city": "Phoenix","status": "active"},
+    {"name": "David", "age": 45, "city": "Seattle","status": "inactive"},
+]
+
+for record in data2:
+    if record["status"] == "active":
+        print(record["name"])
+
+x={record["name"] for record in data2 if record["status"] == "active"}
+print(x)
+
+
