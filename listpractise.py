@@ -81,3 +81,17 @@ print(list1[2:7:1])
 print(list1[::2])
 print(list1[::-1])
 print(list1[::3])
+ 
+numbers = [1, 2, 3, 4, 5]
+squares = []
+
+for num in numbers:
+    squares.append(num ** 2)
+
+print(squares)
+
+numbers = [1, 2, 3, 4, 5]
+
+squares = [num ** 2 for num in numbers]
+
+print(squares)
